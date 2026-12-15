@@ -4,7 +4,7 @@
   "name": "ScummVM",
   "description": "Engine for classic adventure games.",
   "version": "2026.3.0",
-  "image": "ghcr.io/containerpak/scummvm@sha256:2178fd20f2ab52db1dd362e8d2fa3c5a54657c3a2ff6b74344040a080b2fa99c",
+  "image": "ghcr.io/containerpak/scummvm@sha256:e8c96f8b81ed8bdfd702a499c8ce8fe8745746205fc9e3629c5b357407c08d04",
   "binaries": [
     "/usr/bin/scummvm"
   ],
